@@ -1,0 +1,2 @@
+# shortautomate
+Shorts postados automaticamente
