@@ -1,0 +1,33 @@
+# Core
+PyYAML>=6.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+websockets>=12.0
+numpy>=1.26.0
+yt-dlp>=2024.10.0
+
+# Video & Audio processing (FFmpeg bundled fallback + OpenCV + PySceneDetect)
+imageio-ffmpeg>=0.5.1
+opencv-python-headless>=4.10.0
+scenedetect>=0.6.4
+
+# Free / Local AI (CPU + Ollama + Demucs)
+faster-whisper>=1.1.0
+chat-downloader>=0.2.8
+ollama>=0.4.0
+demucs>=4.0.0
+
+# Free / Local TTS
+edge-tts>=6.1.12
+pyttsx3>=2.90
+
+# YouTube Data API v3
+google-api-python-client>=2.140.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# Dashboard & Testing
+streamlit>=1.38.0
+pandas>=2.2.0
+pytest>=8.0.0

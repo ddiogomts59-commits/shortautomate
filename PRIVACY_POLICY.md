@@ -2,8 +2,8 @@
 
 **Última atualização / Last updated:** 14 de dezembro de 2026 / December 14, 2026  
 **Aplicativo / Application:** Gameplay de Milhões (`@gameplaydemilhoes`)  
-**Responsável / Controller:** Diogo Martins
-**Contato / Contact Email:** ddiogo.mts59@gmail.com  
+**Responsável / Controller:** `[SEU NOME OU RAZÃO SOCIAL]`  
+**Contato / Contact Email:** `[SEU_EMAIL@DOMINIO.COM]`  
 
 ---
 
