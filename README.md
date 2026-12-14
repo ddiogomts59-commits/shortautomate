@@ -11,7 +11,7 @@ Ferramenta de automação de edição e publicação de vídeos curtos de games 
 
 **Última atualização / Last updated:** 14/12/2026  
 **Aplicativo / App:** Gameplay de Milhões (`@gameplaydemilhoes`)  
-**Contato / Contact:** `[SEU_EMAIL@DOMINIO.COM]` *(substitua pelo seu e-mail real antes de enviar para revisão no Facebook, Google/YouTube e TikTok)*
+**Contato / Contact:** ddiogo.mts59@gmail.com
 
 ### 1. Dados Acessados e Finalidade (PT-BR)
 O aplicativo **Gameplay de Milhões** é uma ferramenta privada de automação operada pelo titular dos canais conectados para publicar vídeos curtos (Shorts/Reels) via APIs oficiais:
